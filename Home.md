@@ -1,1 +1,1 @@
-Welcome to the NordicSnippets wiki!
+Welcome to the NordicSnippets wiki!!
